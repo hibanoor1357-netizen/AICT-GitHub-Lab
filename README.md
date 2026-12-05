@@ -4,7 +4,7 @@
 This is my Git and GitHub practical lab project.
 
 ## Getting Started
-This project demonstrates basic Git commands and version control.
+Place your work in the drafts/ folders.
 
 ## Student Information
 Name: Hiba Noor
