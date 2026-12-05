@@ -4,7 +4,7 @@
 This is my Git and GitHub practical lab project.
 
 ## Getting Started
-Place your work in the submissions/ folder.
+Complete [CHECKLIST.md](CHECKLIST.md), then place your work in the submissions/ folder.
 
 ## Student Information
 Name: Hiba Noor
